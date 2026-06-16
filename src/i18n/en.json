@@ -1,0 +1,81 @@
+{
+  "hero": {
+    "title": "Unity ParticleSystem Complete Guide",
+    "desc": "Master all modules of Unity's powerful particle system"
+  },
+  "modules": {
+    "main": {
+      "name": "Main Module",
+      "desc": "Core particle properties: lifetime, speed, size, rotation, and gravity",
+      "icon": "⚙️"
+    },
+    "emission": {
+      "name": "Emission",
+      "desc": "Control particle spawn rate and burst emissions",
+      "icon": "💥"
+    },
+    "shape": {
+      "name": "Shape",
+      "desc": "Define the emission volume: sphere, cone, box, mesh, and more",
+      "icon": "📐"
+    },
+    "velocity-lifetime": {
+      "name": "Velocity over Lifetime",
+      "desc": "Animate particle velocity throughout their lifetime",
+      "icon": "➡️"
+    },
+    "limit-velocity": {
+      "name": "Limit Velocity over Lifetime",
+      "desc": "Cap particle speed with dampening effects",
+      "icon": "🛑"
+    },
+    "inherit-velocity": {
+      "name": "Inherit Velocity",
+      "desc": "Transfer emitter movement to particles",
+      "icon": "🔄"
+    },
+    "size-lifetime": {
+      "name": "Size over Lifetime",
+      "desc": "Animate particle size throughout their lifetime",
+      "icon": "📏"
+    },
+    "rotation-lifetime": {
+      "name": "Rotation over Lifetime",
+      "desc": "Animate particle rotation throughout their lifetime",
+      "icon": "🔀"
+    },
+    "color-lifetime": {
+      "name": "Color over Lifetime",
+      "desc": "Animate particle color and alpha throughout their lifetime",
+      "icon": "🎨"
+    },
+    "noise": {
+      "name": "Noise",
+      "desc": "Add turbulence and randomness to particle movement",
+      "icon": "🌊"
+    },
+    "sub-emitters": {
+      "name": "Sub Emitters",
+      "desc": "Spawn child particles on birth, death, or collision",
+      "icon": "✨"
+    },
+    "trails": {
+      "name": "Trails",
+      "desc": "Add trail renderers following particle paths",
+      "icon": "〰️"
+    },
+    "renderer": {
+      "name": "Renderer",
+      "desc": "Choose rendering mode: billboard, mesh, or stretched",
+      "icon": "🖼️"
+    }
+  },
+  "detail": {
+    "params": "Parameters",
+    "video": "Video Tutorial",
+    "screenshot": "Unity Editor Screenshot",
+    "tips": "Pro Tips",
+    "back": "← Back to Modules"
+  },
+  "footer": "Unity ParticleSystem Guide | Built with Vite"
+}

@@ -1,0 +1,81 @@
+{
+  "hero": {
+    "title": "Unity ParticleSystem 完全指南",
+    "desc": "掌握 Unity 强大粒子系统的所有模块"
+  },
+  "modules": {
+    "main": {
+      "name": "主模块 (Main Module)",
+      "desc": "粒子核心属性：生命周期、速度、大小、旋转和重力",
+      "icon": "⚙️"
+    },
+    "emission": {
+      "name": "发射 (Emission)",
+      "desc": "控制粒子生成速率和爆发式发射",
+      "icon": "💥"
+    },
+    "shape": {
+      "name": "形状 (Shape)",
+      "desc": "定义发射体积：球形、锥形、盒形、网格等",
+      "icon": "📐"
+    },
+    "velocity-lifetime": {
+      "name": "生命周期速度 (Velocity over Lifetime)",
+      "desc": "在粒子生命周期内动画化速度",
+      "icon": "➡️"
+    },
+    "limit-velocity": {
+      "name": "速度限制 (Limit Velocity over Lifetime)",
+      "desc": "限制粒子速度并添加阻尼效果",
+      "icon": "🛑"
+    },
+    "inherit-velocity": {
+      "name": "继承速度 (Inherit Velocity)",
+      "desc": "将发射器的运动传递给粒子",
+      "icon": "🔄"
+    },
+    "size-lifetime": {
+      "name": "生命周期大小 (Size over Lifetime)",
+      "desc": "在粒子生命周期内动画化大小",
+      "icon": "📏"
+    },
+    "rotation-lifetime": {
+      "name": "生命周期旋转 (Rotation over Lifetime)",
+      "desc": "在粒子生命周期内动画化旋转",
+      "icon": "🔀"
+    },
+    "color-lifetime": {
+      "name": "生命周期颜色 (Color over Lifetime)",
+      "desc": "在粒子生命周期内动画化颜色和透明度",
+      "icon": "🎨"
+    },
+    "noise": {
+      "name": "噪声 (Noise)",
+      "desc": "为粒子运动添加湍流和随机性",
+      "icon": "🌊"
+    },
+    "sub-emitters": {
+      "name": "子发射器 (Sub Emitters)",
+      "desc": "在诞生、死亡或碰撞时生成子粒子",
+      "icon": "✨"
+    },
+    "trails": {
+      "name": "拖尾 (Trails)",
+      "desc": "为粒子路径添加拖尾渲染",
+      "icon": "〰️"
+    },
+    "renderer": {
+      "name": "渲染器 (Renderer)",
+      "desc": "选择渲染模式：公告牌、网格或拉伸",
+      "icon": "🖼️"
+    }
+  },
+  "detail": {
+    "params": "参数说明",
+    "video": "视频教程",
+    "screenshot": "Unity 编辑器截图",
+    "tips": "专业提示",
+    "back": "← 返回模块列表"
+  },
+  "footer": "Unity ParticleSystem 指南 | 使用 Vite 构建"
+}

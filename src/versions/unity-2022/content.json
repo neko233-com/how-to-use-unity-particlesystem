@@ -1,0 +1,869 @@
+{
+  "version": "Unity 2022",
+  "modules": {
+    "main": {
+      "title": {
+        "en": "Main Module - Unity 2022",
+        "zh": "主模块 - Unity 2022"
+      },
+      "description": {
+        "en": "The Main Module is the heart of every Particle System. It defines the core properties that control how particles behave globally.",
+        "zh": "主模块是每个粒子系统的核心。它定义了控制粒子全局行为的核心属性。"
+      },
+      "params": [
+        {
+          "name": "Duration",
+          "en": "How long the Particle System emits particles",
+          "zh": "粒子系统发射粒子的持续时间"
+        },
+        {
+          "name": "Loop",
+          "en": "Whether the Particle System plays in a loop",
+          "zh": "粒子系统是否循环播放"
+        },
+        {
+          "name": "Prewarm",
+          "en": "Loop only: start with particles already emitted",
+          "zh": "仅循环模式：开始时已有粒子发射"
+        },
+        {
+          "name": "Start Lifetime",
+          "en": "How long each particle survives (in seconds)",
+          "zh": "每个粒子的存活时间（秒）"
+        },
+        {
+          "name": "Start Speed",
+          "en": "Initial speed of particles at emission",
+          "zh": "粒子发射时的初始速度"
+        },
+        {
+          "name": "3D Start Size",
+          "en": "Enable separate X, Y, Z size values",
+          "zh": "启用独立的 X、Y、Z 大小值"
+        },
+        {
+          "name": "Start Size",
+          "en": "Initial size of each particle",
+          "zh": "每个粒子的初始大小"
+        },
+        {
+          "name": "3D Start Rotation",
+          "en": "Enable separate X, Y, Z rotation values",
+          "zh": "启用独立的 X、Y、Z 旋转值"
+        },
+        {
+          "name": "Start Rotation",
+          "en": "Initial rotation angle of particles",
+          "zh": "粒子的初始旋转角度"
+        },
+        {
+          "name": "Start Color",
+          "en": "Initial color of particles (gradient supported)",
+          "zh": "粒子的初始颜色（支持渐变）"
+        },
+        {
+          "name": "Gravity Modifier",
+          "en": "Scale of gravity applied to particles",
+          "zh": "应用于粒子的重力缩放"
+        },
+        {
+          "name": "Simulation Space",
+          "en": "Local, World, or Custom coordinate system",
+          "zh": "本地、世界或自定义坐标系"
+        },
+        {
+          "name": "Simulation Speed",
+          "en": "Adjust the speed of the simulation",
+          "zh": "调整模拟速度"
+        },
+        {
+          "name": "Delta Time",
+          "en": "Scaled or Unscaled time for simulation",
+          "zh": "缩放或非缩放时间用于模拟"
+        },
+        {
+          "name": "Max Particles",
+          "en": "Maximum number of particles alive at once",
+          "zh": "同时存活的最大粒子数"
+        }
+      ],
+      "tips": [
+        {
+          "en": "Use Simulation Space = World for particle effects that should stay in place (e.g., explosion debris)",
+          "zh": "对于应该保持在原位的粒子效果（如爆炸碎片），使用 Simulation Space = World"
+        },
+        {
+          "en": "Start Lifetime with random range creates natural-looking particle variation",
+          "zh": "使用随机范围的 Start Lifetime 可以创建自然的粒子变化效果"
+        },
+        {
+          "en": "Max Particles is crucial for performance - keep it as low as possible",
+          "zh": "Max Particles 对性能至关重要 - 尽可能保持较低的值"
+        }
+      ],
+      "videoId": "example-youtube-id-1",
+      "screenshot": "main-module-2022.png"
+    },
+    "emission": {
+      "title": {
+        "en": "Emission Module - Unity 2022",
+        "zh": "发射模块 - Unity 2022"
+      },
+      "description": {
+        "en": "The Emission Module controls how many particles are emitted and when. It supports both constant emission and burst patterns.",
+        "zh": "发射模块控制发射多少粒子以及何时发射。它支持持续发射和爆发模式。"
+      },
+      "params": [
+        {
+          "name": "Rate over Time",
+          "en": "Number of particles emitted per second",
+          "zh": "每秒发射的粒子数"
+        },
+        {
+          "name": "Rate over Distance",
+          "en": "Number of particles emitted per unit of distance moved",
+          "zh": "每移动一个单位距离发射的粒子数"
+        },
+        {
+          "name": "Bursts",
+          "en": "Array of burst entries that emit particles at specific times",
+          "zh": "爆发条目数组，在特定时间发射粒子"
+        },
+        {
+          "name": "Burst: Time",
+          "en": "Time (in seconds) at which the burst occurs",
+          "zh": "爆发发生的时间（秒）"
+        },
+        {
+          "name": "Burst: Count",
+          "en": "Number of particles to emit in the burst",
+          "zh": "爆发中发射的粒子数"
+        },
+        {
+          "name": "Burst: Cycles",
+          "en": "Number of times to play the burst (0 = infinite)",
+          "zh": "爆发播放次数（0 = 无限）"
+        },
+        {
+          "name": "Burst: Interval",
+          "en": "Time between each cycle of the burst",
+          "zh": "爆发每个周期之间的间隔时间"
+        },
+        {
+          "name": "Burst: Probability",
+          "en": "Probability that each burst cycle will occur (0-1)",
+          "zh": "每个爆发周期发生的概率（0-1）"
+        }
+      ],
+      "tips": [
+        {
+          "en": "Combine Rate over Time with Bursts for complex emission patterns",
+          "zh": "将 Rate over Time 与 Bursts 结合使用可以创建复杂的发射模式"
+        },
+        {
+          "en": "Use Rate over Distance for effects tied to movement (e.g., tire smoke)",
+          "zh": "对于与运动绑定的效果（如轮胎烟雾），使用 Rate over Distance"
+        },
+        {
+          "en": "Burst Probability is great for randomized effects like sparks",
+          "zh": "Burst Probability 非常适合随机效果，如火花"
+        }
+      ],
+      "videoId": "example-youtube-id-2",
+      "screenshot": "emission-module-2022.png"
+    },
+    "shape": {
+      "title": {
+        "en": "Shape Module - Unity 2022",
+        "zh": "形状模块 - Unity 2022"
+      },
+      "description": {
+        "en": "The Shape Module defines the volume or surface from which particles are emitted. It determines the initial direction and position of particles.",
+        "zh": "形状模块定义了粒子发射的体积或表面。它决定了粒子的初始方向和位置。"
+      },
+      "params": [
+        {
+          "name": "Shape",
+          "en": "Type of emission shape (Sphere, Cone, Box, etc.)",
+          "zh": "发射形状类型（球形、锥形、盒形等）"
+        },
+        {
+          "name": "Sphere: Radius",
+          "en": "Radius of the sphere emission volume",
+          "zh": "球形发射体积的半径"
+        },
+        {
+          "name": "Cone: Angle",
+          "en": "Angle of the cone at its point",
+          "zh": "锥形顶点的角度"
+        },
+        {
+          "name": "Cone: Radius",
+          "en": "Radius of the cone's base",
+          "zh": "锥形底面的半径"
+        },
+        {
+          "name": "Box: Scale",
+          "en": "Dimensions of the box (X, Y, Z)",
+          "zh": "盒形的尺寸（X、Y、Z）"
+        },
+        {
+          "name": "Mesh: Type",
+          "en": "Vertex, Edge, or Triangle emission from mesh",
+          "zh": "从网格的顶点、边或三角形发射"
+        },
+        {
+          "name": "Position",
+          "en": "Offset of the emission shape from the Transform",
+          "zh": "发射形状相对于 Transform 的偏移"
+        },
+        {
+          "name": "Rotation",
+          "en": "Rotation of the emission shape",
+          "zh": "发射形状的旋转"
+        },
+        {
+          "name": "Scale",
+          "en": "Scale of the emission shape",
+          "zh": "发射形状的缩放"
+        },
+        {
+          "name": "Align To Direction",
+          "en": "Orient particles based on their initial direction",
+          "zh": "根据初始方向调整粒子方向"
+        },
+        {
+          "name": "Randomize Direction",
+          "en": "Add randomness to the particle direction",
+          "zh": "为粒子方向添加随机性"
+        },
+        {
+          "name": "Spherize Direction",
+          "en": "Blend direction from original to spherical",
+          "zh": "将方向从原始混合到球形"
+        },
+        {
+          "name": "Randomize Position",
+          "en": "Add randomness to the emission position",
+          "zh": "为发射位置添加随机性"
+        }
+      ],
+      "tips": [
+        {
+          "en": "Use Mesh shape for effects that follow object geometry (e.g., fire on a character)",
+          "zh": "使用 Mesh 形状可以让效果跟随对象几何体（如角色身上的火焰）"
+        },
+        {
+          "en": "Cone shape is perfect for fountain-like effects",
+          "zh": "锥形非常适合喷泉类效果"
+        },
+        {
+          "en": "Randomize Direction adds natural variation to particle streams",
+          "zh": "Randomize Direction 为粒子流添加自然变化"
+        }
+      ],
+      "videoId": "example-youtube-id-3",
+      "screenshot": "shape-module-2022.png"
+    },
+    "velocity-lifetime": {
+      "title": {
+        "en": "Velocity over Lifetime - Unity 2022",
+        "zh": "生命周期速度 - Unity 2022"
+      },
+      "description": {
+        "en": "Controls the velocity of particles throughout their lifetime. Use curves to define how speed changes over time.",
+        "zh": "控制粒子在整个生命周期内的速度。使用曲线定义速度如何随时间变化。"
+      },
+      "params": [
+        {
+          "name": "Linear XYZ",
+          "en": "Constant velocity applied to particles in X, Y, Z",
+          "zh": "应用于粒子的恒定速度（X、Y、Z）"
+        },
+        {
+          "name": "Orbital XYZ",
+          "en": "Orbital velocity around a center point",
+          "zh": "围绕中心点的轨道速度"
+        },
+        {
+          "name": "Offset XYZ",
+          "en": "Offset from the center of orbital rotation",
+          "zh": "轨道旋转中心的偏移"
+        },
+        {
+          "name": "Radial",
+          "en": "Velocity away from or towards the center",
+          "zh": "远离或朝向中心的速度"
+        },
+        {
+          "name": "Speed Modifier",
+          "en": "Scale the particle speed along its direction",
+          "zh": "沿粒子方向缩放粒子速度"
+        }
+      ],
+      "tips": [
+        {
+          "en": "Use orbital velocity for spiral effects like tornadoes or galaxy simulations",
+          "zh": "使用轨道速度创建螺旋效果，如龙卷风或星系模拟"
+        },
+        {
+          "en": "Combine linear and radial for vortex effects",
+          "zh": "结合线性和径向速度创建漩涡效果"
+        }
+      ],
+      "videoId": "example-youtube-id-4",
+      "screenshot": "velocity-lifetime-2022.png"
+    },
+    "limit-velocity": {
+      "title": {
+        "en": "Limit Velocity over Lifetime - Unity 2022",
+        "zh": "速度限制 - Unity 2022"
+      },
+      "description": {
+        "en": "Limits the velocity of particles over their lifetime, useful for simulating drag and deceleration effects.",
+        "zh": "限制粒子在生命周期内的速度，用于模拟阻力和减速效果。"
+      },
+      "params": [
+        {
+          "name": "Separate Axes",
+          "en": "Enable different limits for X, Y, Z",
+          "zh": "为 X、Y、Z 启用不同的限制"
+        },
+        {
+          "name": "Speed",
+          "en": "Maximum speed limit",
+          "zh": "最大速度限制"
+        },
+        {
+          "name": "Dampen",
+          "en": "How much to slow down particles exceeding the limit (0-1)",
+          "zh": "超过限制时减速的程度（0-1）"
+        },
+        {
+          "name": "Drag",
+          "en": "Constant drag applied to particle velocity",
+          "zh": "应用于粒子速度的恒定阻力"
+        },
+        {
+          "name": "Multiply by Size",
+          "en": "Larger particles experience more drag",
+          "zh": "较大的粒子受到更多阻力"
+        },
+        {
+          "name": "Multiply by Velocity",
+          "en": "Faster particles experience more drag",
+          "zh": "较快的粒子受到更多阻力"
+        }
+      ],
+      "tips": [
+        {
+          "en": "Use Dampen for smooth deceleration instead of abrupt stopping",
+          "zh": "使用 Dampen 实现平滑减速而不是突然停止"
+        },
+        {
+          "en": "Multiply by Size simulates realistic air resistance for different sized particles",
+          "zh": "Multiply by Size 可以模拟不同大小粒子的真实空气阻力"
+        }
+      ],
+      "videoId": "example-youtube-id-5",
+      "screenshot": "limit-velocity-2022.png"
+    },
+    "inherit-velocity": {
+      "title": {
+        "en": "Inherit Velocity - Unity 2022",
+        "zh": "继承速度 - Unity 2022"
+      },
+      "description": {
+        "en": "Controls how much of the emitter's velocity is transferred to its particles.",
+        "zh": "控制发射器的速度有多少传递给其粒子。"
+      },
+      "params": [
+        {
+          "name": "Mode",
+          "en": "Current or Initial velocity of the emitter",
+          "zh": "发射器的当前或初始速度"
+        },
+        {
+          "name": "Multiplier",
+          "en": "How much velocity to inherit (0-100%)",
+          "zh": "继承多少速度（0-100%）"
+        }
+      ],
+      "tips": [
+        {
+          "en": "Use Current mode for particles on moving objects (e.g., car exhaust)",
+          "zh": "对于移动物体上的粒子（如汽车尾气），使用 Current 模式"
+        },
+        {
+          "en": "Use Initial mode for burst effects that should continue in the emitter's direction",
+          "zh": "对于应该沿发射器方向继续的爆发效果，使用 Initial 模式"
+        }
+      ],
+      "videoId": "example-youtube-id-6",
+      "screenshot": "inherit-velocity-2022.png"
+    },
+    "size-lifetime": {
+      "title": {
+        "en": "Size over Lifetime - Unity 2022",
+        "zh": "生命周期大小 - Unity 2022"
+      },
+      "description": {
+        "en": "Controls how the size of particles changes throughout their lifetime using curves.",
+        "zh": "使用曲线控制粒子大小在生命周期内如何变化。"
+      },
+      "params": [
+        {
+          "name": "Separate Axes",
+          "en": "Enable different size curves for X, Y, Z",
+          "zh": "为 X、Y、Z 启用不同的大小曲线"
+        },
+        {
+          "name": "Size",
+          "en": "Curve controlling size over lifetime",
+          "zh": "控制生命周期内大小的曲线"
+        },
+        {
+          "name": "Random Between Two Constants",
+          "en": "Each particle gets a random size from a range",
+          "zh": "每个粒子从范围内获得随机大小"
+        }
+      ],
+      "tips": [
+        {
+          "en": "Shrink particles to zero at the end for smooth fade-out effects",
+          "zh": "在结束时将粒子缩小到零以实现平滑的淡出效果"
+        },
+        {
+          "en": "Use Separate Axes for stretched or squished particle effects",
+          "zh": "使用 Separate Axes 创建拉伸或压缩的粒子效果"
+        }
+      ],
+      "videoId": "example-youtube-id-7",
+      "screenshot": "size-lifetime-2022.png"
+    },
+    "rotation-lifetime": {
+      "title": {
+        "en": "Rotation over Lifetime - Unity 2022",
+        "zh": "生命周期旋转 - Unity 2022"
+      },
+      "description": {
+        "en": "Controls how the rotation of particles changes throughout their lifetime.",
+        "zh": "控制粒子旋转在生命周期内如何变化。"
+      },
+      "params": [
+        {
+          "name": "Separate Axes",
+          "en": "Enable different rotation for X, Y, Z",
+          "zh": "为 X、Y、Z 启用不同的旋转"
+        },
+        {
+          "name": "Angular Velocity",
+          "en": "Speed of rotation in degrees per second",
+          "zh": "旋转速度（度/秒）"
+        }
+      ],
+      "tips": [
+        {
+          "en": "Use angular velocity for spinning effects like leaves falling",
+          "zh": "使用角速度创建旋转效果，如落叶"
+        },
+        {
+          "en": "Random angular velocity creates more natural-looking particle movement",
+          "zh": "随机角速度可以创建更自然的粒子运动"
+        }
+      ],
+      "videoId": "example-youtube-id-8",
+      "screenshot": "rotation-lifetime-2022.png"
+    },
+    "color-lifetime": {
+      "title": {
+        "en": "Color over Lifetime - Unity 2022",
+        "zh": "生命周期颜色 - Unity 2022"
+      },
+      "description": {
+        "en": "Controls how the color and transparency of particles change throughout their lifetime.",
+        "zh": "控制粒子颜色和透明度在生命周期内如何变化。"
+      },
+      "params": [
+        {
+          "name": "Color",
+          "en": "Gradient controlling color and alpha over lifetime",
+          "zh": "控制生命周期内颜色和透明度的渐变"
+        }
+      ],
+      "tips": [
+        {
+          "en": "Fade alpha to zero at the end for smooth particle disappearance",
+          "zh": "在结束时将透明度渐变到零以实现平滑的粒子消失"
+        },
+        {
+          "en": "Use color gradients to simulate heat effects (white → yellow → red → black)",
+          "zh": "使用颜色渐变模拟热效果（白色 → 黄色 → 红色 → 黑色）"
+        }
+      ],
+      "videoId": "example-youtube-id-9",
+      "screenshot": "color-lifetime-2022.png"
+    },
+    "noise": {
+      "title": {
+        "en": "Noise Module - Unity 2022",
+        "zh": "噪声模块 - Unity 2022"
+      },
+      "description": {
+        "en": "Adds turbulence and randomness to particle movement, creating organic and natural-looking effects.",
+        "zh": "为粒子运动添加湍流和随机性，创建有机和自然的效果。"
+      },
+      "params": [
+        {
+          "name": "Strength",
+          "en": "Amount of noise applied to particle position",
+          "zh": "应用于粒子位置的噪力量"
+        },
+        {
+          "name": "Frequency",
+          "en": "How quickly the noise changes over time",
+          "zh": "噪声随时间变化的速度"
+        },
+        {
+          "name": "Scroll Speed",
+          "en": "Speed of the noise texture scrolling",
+          "zh": "噪声纹理滚动的速度"
+        },
+        {
+          "name": "Damping",
+          "en": "Reduces noise strength over particle lifetime",
+          "zh": "在粒子生命周期内减少噪力量"
+        },
+        {
+          "name": "Octave",
+          "en": "Number of noise layers for more detail",
+          "zh": "噪声层数以获得更多细节"
+        },
+        {
+          "name": "Position Amount",
+          "en": "How much noise affects position",
+          "zh": "噪声影响位置的程度"
+        },
+        {
+          "name": "Rotation Amount",
+          "en": "How much noise affects rotation (degrees/sec)",
+          "zh": "噪声影响旋转的程度（度/秒）"
+        },
+        {
+          "name": "Size Amount",
+          "en": "How much noise affects size",
+          "zh": "噪声影响大小的程度"
+        },
+        {
+          "name": "Quality",
+          "en": "Low (2D) or High (3D) quality noise",
+          "zh": "低（2D）或高（3D）质量噪声"
+        },
+        {
+          "name": "Remap",
+          "en": "Remap noise values to a different range",
+          "zh": "将噪声值重新映射到不同范围"
+        }
+      ],
+      "tips": [
+        {
+          "en": "High Frequency + Low Strength = subtle shimmer effect",
+          "zh": "高频率 + 低强度 = 微妙的闪烁效果"
+        },
+        {
+          "en": "Low Frequency + High Strength = chaotic, turbulent movement",
+          "zh": "低频率 + 高强度 = 混乱、湍流运动"
+        },
+        {
+          "en": "Use Damping to calm particles as they age",
+          "zh": "使用 Damping 让粒子在老化时趋于平静"
+        }
+      ],
+      "videoId": "example-youtube-id-10",
+      "screenshot": "noise-module-2022.png"
+    },
+    "sub-emitters": {
+      "title": {
+        "en": "Sub Emitters Module - Unity 2022",
+        "zh": "子发射器模块 - Unity 2022"
+      },
+      "description": {
+        "en": "Spawns child particle systems when specific events occur: birth, death, or collision of parent particles.",
+        "zh": "当特定事件发生时生成子粒子系统：父粒子的诞生、死亡或碰撞。"
+      },
+      "params": [
+        {
+          "name": "Sub Emitters",
+          "en": "Array of sub-emitter configurations",
+          "zh": "子发射器配置数组"
+        },
+        {
+          "name": "Emit Probability",
+          "en": "Probability that a sub-emitter will trigger (0-1)",
+          "zh": "子发射器触发的概率（0-1）"
+        },
+        {
+          "name": "Type: Birth",
+          "en": "Emit when a parent particle is born",
+          "zh": "当父粒子诞生时发射"
+        },
+        {
+          "name": "Type: Collision",
+          "en": "Emit when a parent particle collides",
+          "zh": "当父粒子碰撞时发射"
+        },
+        {
+          "name": "Type: Death",
+          "en": "Emit when a parent particle dies",
+          "zh": "当父粒子死亡时发射"
+        },
+        {
+          "name": "Type: Trigger",
+          "en": "Emit when triggered by a script",
+          "zh": "当被脚本触发时发射"
+        },
+        {
+          "name": "Inherit",
+          "en": "What properties to inherit from parent (Color, Size, etc.)",
+          "zh": "从父粒子继承哪些属性（颜色、大小等）"
+        }
+      ],
+      "tips": [
+        {
+          "en": "Sub Emitters are expensive - use Emit Probability to control density",
+          "zh": "子发射器开销较大 - 使用 Emit Probability 控制密度"
+        },
+        {
+          "en": "Birth sub-emitters are great for trail effects that spawn particles along the path",
+          "zh": "Birth 子发射器非常适合沿路径生成粒子的拖尾效果"
+        },
+        {
+          "en": "Death sub-emitters create satisfying impact/explosion effects",
+          "zh": "Death 子发射器可以创建令人满意的冲击/爆炸效果"
+        }
+      ],
+      "videoId": "example-youtube-id-11",
+      "screenshot": "sub-emitters-2022.png"
+    },
+    "trails": {
+      "title": {
+        "en": "Trails Module - Unity 2022",
+        "zh": "拖尾模块 - Unity 2022"
+      },
+      "description": {
+        "en": "Adds trail renderers that follow particle paths, creating streaks and tails behind moving particles.",
+        "zh": "添加跟随粒子路径的拖尾渲染器，在移动粒子后面创建条纹和尾巴。"
+      },
+      "params": [
+        {
+          "name": "Mode",
+          "en": "Particles or Rope trail rendering mode",
+          "zh": "粒子或绳索拖尾渲染模式"
+        },
+        {
+          "name": "Ratio",
+          "en": "Percentage of particles that have trails (0-1)",
+          "zh": "拥有拖尾的粒子百分比（0-1）"
+        },
+        {
+          "name": "Lifetime",
+          "en": "How long trails persist after particle death",
+          "zh": "粒子死亡后拖尾持续多长时间"
+        },
+        {
+          "name": "Minimum Vertex Distance",
+          "en": "Distance before a new trail vertex is added",
+          "zh": "添加新拖尾顶点之前的距离"
+        },
+        {
+          "name": "Width over Trail",
+          "en": "Curve controlling trail width from start to end",
+          "zh": "控制拖尾从开始到结束宽度的曲线"
+        },
+        {
+          "name": "Color over Trail",
+          "en": "Gradient controlling trail color from start to end",
+          "zh": "控制拖尾从开始到结束颜色的渐变"
+        },
+        {
+          "name": "Inherit Particle Color",
+          "en": "Use the particle's color for the trail",
+          "zh": "使用粒子的颜色作为拖尾颜色"
+        },
+        {
+          "name": "Width over Particle",
+          "en": "Scale trail width based on particle size",
+          "zh": "根据粒子大小缩放拖尾宽度"
+        },
+        {
+          "name": "World Space",
+          "en": "Generate trail vertices in world space",
+          "zh": "在世界空间中生成拖尾顶点"
+        },
+        {
+          "name": "Die with Particles",
+          "en": "Remove trails when their parent particle dies",
+          "zh": "当父粒子死亡时移除拖尾"
+        },
+        {
+          "name": "Ribbon Count",
+          "en": "Number of ribbon trails per particle",
+          "zh": "每个粒子的丝带拖尾数量"
+        },
+        {
+          "name": "Split Sub-emitter Ribbons",
+          "en": "Split ribbons at sub-emitter particle positions",
+          "zh": "在子发射器粒子位置分割丝带"
+        },
+        {
+          "name": "Texture Mode",
+          "en": "Stretch or Distribute texture along trail",
+          "zh": "沿拖尾拉伸或分布纹理"
+        }
+      ],
+      "tips": [
+        {
+          "en": "Use Lifetime = 0 for instant trails that disappear immediately",
+          "zh": "使用 Lifetime = 0 创建立即消失的即时拖尾"
+        },
+        {
+          "en": "Rope mode creates smoother, more connected trails than Particles mode",
+          "zh": "绳索模式比粒子模式创建更平滑、更连接的拖尾"
+        },
+        {
+          "en": "Texture Mode = Stretch works best for most trail effects",
+          "zh": "Texture Mode = Stretch 对于大多数拖尾效果效果最佳"
+        }
+      ],
+      "videoId": "example-youtube-id-12",
+      "screenshot": "trails-module-2022.png"
+    },
+    "renderer": {
+      "title": {
+        "en": "Renderer Module - Unity 2022",
+        "zh": "渲染器模块 - Unity 2022"
+      },
+      "description": {
+        "en": "Controls how particles are rendered: as billboards (always facing camera), meshes, or stretched quads.",
+        "zh": "控制粒子的渲染方式：作为公告牌（始终面向相机）、网格或拉伸四边形。"
+      },
+      "params": [
+        {
+          "name": "Render Mode",
+          "en": "Billboard, Horizontal Billboard, Vertical Billboard, Mesh, or None",
+          "zh": "公告牌、水平公告牌、垂直公告牌、网格或无"
+        },
+        {
+          "name": "Sort Mode",
+          "en": "None, By Distance, Oldest in Front, or Youngest in Front",
+          "zh": "无、按距离、最旧在前或最新在前"
+        },
+        {
+          "name": "Sort Fudge",
+          "en": "Bias for sorting particles (lower = further back)",
+          "zh": "粒子排序偏差（较低 = 更靠后）"
+        },
+        {
+          "name": "Material",
+          "en": "Material used to render particles",
+          "zh": "用于渲染粒子的材质"
+        },
+        {
+          "name": "Trail Material",
+          "en": "Material used to render particle trails",
+          "zh": "用于渲染粒子拖尾的材质"
+        },
+        {
+          "name": "Mesh",
+          "en": "Mesh to use when Render Mode is Mesh",
+          "zh": "渲染模式为网格时使用的网格"
+        },
+        {
+          "name": "Min/Max Particle Size",
+          "en": "Clamp particle size to this range",
+          "zh": "将粒子大小限制在此范围内"
+        },
+        {
+          "name": "Camera Velocity Scale",
+          "en": "How much camera movement stretches particles",
+          "zh": "相机移动拉伸粒子的程度"
+        },
+        {
+          "name": "Velocity Scale",
+          "en": "How much particle velocity stretches the particle",
+          "zh": "粒子速度拉伸粒子的程度"
+        },
+        {
+          "name": "Length Scale",
+          "en": "How much to stretch particles in their direction of travel",
+          "zh": "沿运动方向拉伸粒子的程度"
+        },
+        {
+          "name": "Normal Direction",
+          "en": "Bias of particle normals (0 = towards camera, 1 = towards center)",
+          "zh": "粒子法线的偏差（0 = 朝向相机，1 = 朝向中心）"
+        },
+        {
+          "name": "Pivot",
+          "en": "Pivot point offset for particle rotation",
+          "zh": "粒子旋转的枢轴点偏移"
+        },
+        {
+          "name": "Sorting Fudge",
+          "en": "Lower values draw particles behind other objects",
+          "zh": "较低的值将粒子绘制在其他对象后面"
+        },
+        {
+          "name": "Cast Shadows",
+          "en": "Whether particles cast shadows (On, Off, Two Sided, Shadows Only)",
+          "zh": "粒子是否投射阴影（开、关、双面、仅阴影）"
+        },
+        {
+          "name": "Receive Shadows",
+          "en": "Whether particles receive shadows from other objects",
+          "zh": "粒子是否接收来自其他对象的阴影"
+        },
+        {
+          "name": "Shadow Bias",
+          "en": "Shadow map bias to reduce shadow artifacts",
+          "zh": "阴影贴图偏差以减少阴影伪影"
+        },
+        {
+          "name": "Rendering Layer Mask",
+          "en": "Which rendering layer the particles belong to",
+          "zh": "粒子所属的渲染层"
+        },
+        {
+          "name": "Light Probes",
+          "en": "How particles sample light probes",
+          "zh": "粒子如何采样光照探针"
+        },
+        {
+          "name": "Reflection Probes",
+          "en": "How particles sample reflection probes",
+          "zh": "粒子如何采样反射探针"
+        }
+      ],
+      "tips": [
+        {
+          "en": "Billboard mode is the most common and performant for most effects",
+          "zh": "公告牌模式对于大多数效果是最常见和高性能的"
+        },
+        {
+          "en": "Mesh mode is great for 3D particles like debris, rocks, or confetti",
+          "zh": "网格模式非常适合 3D 粒子，如碎片、岩石或彩纸"
+        },
+        {
+          "en": "Sort Mode = By Distance ensures correct transparency blending",
+          "zh": "Sort Mode = By Distance 确保正确的透明度混合"
+        },
+        {
+          "en": "Cast Shadows can significantly impact performance - use sparingly",
+          "zh": "投射阴影会显著影响性能 - 谨慎使用"
+        }
+      ],
+      "videoId": "example-youtube-id-13",
+      "screenshot": "renderer-module-2022.png"
+    }
+  }
+}

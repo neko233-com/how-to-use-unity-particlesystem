@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Unity ParticleSystem Guide</title>
+  <link rel="stylesheet" href="./src/style.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo">
+        <h1>ParticleSystem Guide</h1>
+      </div>
+      <div class="controls">
+        <div class="version-switcher">
+          <label for="version-select">Version:</label>
+          <select id="version-select">
+            <option value="unity-2022" selected>Unity 2022</option>
+            <option value="unity-6">Unity 6</option>
+            <option value="tuanjie-1.9">Tuanjie 1.9.x</option>
+          </select>
+        </div>
+        <div class="lang-switcher">
+          <button id="lang-en" class="lang-btn active">EN</button>
+          <button id="lang-zh" class="lang-btn">中文</button>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h2 id="hero-title">Unity ParticleSystem Complete Guide</h2>
+      <p id="hero-desc">Master all modules of Unity's powerful particle system</p>
+    </section>
+
+    <section class="modules-grid" id="modules-container">
+      <!-- Modules will be loaded dynamically -->
+    </section>
+
+    <section class="module-detail" id="module-detail" style="display: none;">
+      <button id="back-btn" class="back-btn">← Back to Modules</button>
+      <div id="detail-content">
+        <!-- Module detail will be loaded here -->
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p id="footer-text">Unity ParticleSystem Guide | Built with Vite</p>
+  </footer>
+
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
